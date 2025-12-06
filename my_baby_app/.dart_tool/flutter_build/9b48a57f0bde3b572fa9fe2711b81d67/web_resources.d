@@ -1,0 +1,1 @@
+ /home/ubuntu/my_baby_app/build/web/manifest.json:  /home/ubuntu/my_baby_app/web/index.html /home/ubuntu/my_baby_app/web/manifest.json

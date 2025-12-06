@@ -1,0 +1,23 @@
+{
+    "name": "Мой Малыш 0–2 года",
+    "short_name": "Мой Малыш",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#FFB6C1",
+    "description": "Приложение для отслеживания развития ребёнка от 0 до 2 лет",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

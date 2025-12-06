@@ -1,0 +1,59 @@
+name: my_baby_app
+description: Мобильное приложение для молодых мам - трекинг развития ребёнка 0-2 года
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI и иконки
+  cupertino_icons: ^1.0.2
+  
+  # Локальное хранение
+  shared_preferences: ^2.2.2
+  
+  # Работа с изображениями
+  image_picker: ^1.0.7
+  
+  # Форматирование дат
+  intl: ^0.18.1
+  
+  # Управление состоянием
+  provider: ^6.1.1
+  
+  # Графики
+  fl_chart: ^0.66.0
+  
+  # Аудио плеер
+  just_audio: ^0.9.36
+  audio_service: ^0.18.12
+  
+  # Push-уведомления
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.2
+  
+  # Экспорт данных и шаринг
+  share_plus: ^7.2.1
+  path_provider: ^2.1.1
+  
+  # Открытие ссылок
+  url_launcher: ^6.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Ассеты приложения
+  assets:
+    - assets/weeks.json
+    - assets/who_standards_boys.json
+    - assets/who_standards_girls.json
+    - assets/vaccinations_russia.json
